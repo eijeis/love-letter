@@ -1,0 +1,43 @@
+body {
+    background: linear-gradient(to bottom right, #fbe7e7, #f7d9d9);
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Playfair Display', serif;
+}
+
+.letter {
+    background: #fffaf7;
+    width: 420px;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 42px;
+    text-align: center;
+    color: #b23a48;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #333;
+}
+
+.signature {
+    margin-top: 30px;
+    text-align: right;
+    font-family: 'Great Vibes', cursive;
+    font-size: 22px;
+    color: #b23a48;
+}
+
+.signature span {
+    font-size: 26px;
+}
